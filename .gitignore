@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+tracking_list.json
+processed_fills.json
+logs/
+*.log
+.venv/
+venv/
